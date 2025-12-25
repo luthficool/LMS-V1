@@ -1,0 +1,5 @@
+{
+  "name": "EduSmart LMS",
+  "description": "A comprehensive Learning Management System with role-based access, automated attendance, anti-cheating CBT, and gamified leaderboards.",
+  "requestFramePermissions": []
+}
